@@ -1,0 +1,17 @@
+[project]
+name = "reportwork"
+version = "0.1.0"
+description = "PDF report extraction and processing toolkit"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy==1.23.5",
+    "pandas==2.0.3",
+    "tabula-py",
+    "pymupdf",
+    "python-docx",
+    "lxml",
+]
+
+[project.scripts]
+reportwork = "reportwork:main"
